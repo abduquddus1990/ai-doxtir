@@ -10,7 +10,8 @@
   "o08_1951_bugun",
   "o09_dunyo",
   "o10_2028",
-  "o11_balandlik"
+  "o11_balandlik",
+  "o12_chuqurlik"
  ],
  "log": {
   "2026-11-24_manual": [
@@ -43,6 +44,9 @@
   ],
   "2026-11-30_manual": [
    "o11_balandlik"
+  ],
+  "2026-11-30_pm": [
+   "o12_chuqurlik"
   ]
  },
  "sponsor_counts": {},
