@@ -1,0 +1,198 @@
+{
+ "id": "o14_qurama",
+ "series": "Olmaliq sirlari",
+ "title": "Qurama tog'lari",
+ "tags": [
+  "olmaliq",
+  "tabiat"
+ ],
+ "assets": {
+  "fly": {
+   "build": "geo",
+   "params": {
+    "target": "qurama",
+    "dist": 20,
+    "tilt": 16,
+    "heading": 0,
+    "size": [
+     1080,
+     1920
+    ],
+    "fly": {
+     "frames": 5,
+     "dist_to": 12,
+     "heading_to": 15,
+     "tilt_to": 22
+    },
+    "exag": 1.8
+   },
+   "samples": 14
+  },
+  "ridge": {
+   "build": "geo",
+   "params": {
+    "target": [
+     69.8,
+     40.735
+    ],
+    "dist": 8,
+    "tilt": 18,
+    "heading": 300,
+    "size": [
+     1080,
+     1920
+    ],
+    "exag": 1.8
+   },
+   "samples": 14
+  },
+  "back": {
+   "build": "geo",
+   "params": {
+    "target": "olmaliq",
+    "dist": 16,
+    "tilt": 25,
+    "heading": 10,
+    "size": [
+     1080,
+     1920
+    ],
+    "pins": [
+     {
+      "at": "olmaliq",
+      "name": "city",
+      "marker": true
+     }
+    ],
+    "exag": 1.6
+   },
+   "samples": 14
+  }
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "dur": 3.6,
+   "img": "fly",
+   "lines": [
+    [
+     "Olmaliqni janubdan",
+     72,
+     "teal"
+    ],
+    [
+     "*o'rab turgan* tog'lar",
+     76,
+     "copper"
+    ]
+   ]
+  },
+  {
+   "type": "stages",
+   "steps": [
+    {
+     "img": "fly",
+     "dur": 4.2,
+     "badge": [
+      "QURAMA",
+      "copper"
+     ],
+     "lines": [
+      [
+       "*Qurama tog'lari*",
+       82,
+       "copper"
+      ]
+     ],
+     "zoom": [
+      1.1,
+      1.2
+     ],
+     "view": [
+      1.0,
+      "center"
+     ]
+    },
+    {
+     "img": "ridge",
+     "dur": 4.4,
+     "badge": [
+      "BALANDLIK",
+      "teal"
+     ],
+     "lines": [
+      [
+       "Videodagi eng baland",
+       66,
+       "teal"
+      ],
+      [
+       "nuqta — *2260 metr*",
+       76,
+       "teal"
+      ]
+     ],
+     "zoom": [
+      1.0,
+      1.1
+     ],
+     "view": [
+      1.0,
+      "center"
+     ]
+    },
+    {
+     "img": "back",
+     "dur": 4.4,
+     "badge": [
+      "BOYLIK",
+      "amber"
+     ],
+     "lines": [
+      [
+       "Ruda konlari —",
+       72,
+       "teal"
+      ],
+      [
+       "*shu tog'larda*",
+       80,
+       "amber"
+      ]
+     ],
+     "zoom": [
+      1.0,
+      1.1
+     ],
+     "view": [
+      1.0,
+      "city"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "dur": 4.6,
+   "img": "ridge",
+   "zoom": [
+    1.1,
+    1.2
+   ],
+   "lines": [
+    [
+     "Qurama tog'larida",
+     70,
+     "teal"
+    ],
+    [
+     "*dam olganmisiz*?",
+     80,
+     "copper"
+    ]
+   ]
+  }
+ ],
+ "instagram": "Olmaliqni janubdan o'rab turgan tog'lar ⛰\n\nBu — Qurama tog'lari. Haqiqiy relyef ma'lumotiga ko'ra, videodagi hududning eng baland nuqtasi 2260 metr. Olmaliq kombinatining ruda konlari aynan shu tog'larning shimoliy yonbag'rida joylashgan.\n\n💬 Qurama tog'larida qayerda dam olgansiz?\n📍 Olmaliq\n\nManba: Relyef: Copernicus DEM GLO-30 (loyiha hisob-kitobi), surat: Copernicus Sentinel-2 (2025)\n\n#olmaliq #almalyk #toshkentviloyati #olmaliqliklar #uzbekistan #3d #ai_olmaliq",
+ "num": 14
+}

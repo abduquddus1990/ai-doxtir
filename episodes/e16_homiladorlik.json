@@ -1,0 +1,178 @@
+{
+ "id": "e16_homiladorlik",
+ "series": "Tish sirlari",
+ "title": "Homiladorlik va milk",
+ "tags": [
+  "stomatologiya",
+  "ayollar"
+ ],
+ "assets": {
+  "p0": {
+   "build": "front",
+   "params": {}
+  },
+  "p1": {
+   "build": "front",
+   "params": {
+    "gum_red": true
+   }
+  },
+  "g1": {
+   "build": "section",
+   "params": {
+    "gum": "red"
+   }
+  },
+  "p2": {
+   "build": "front",
+   "params": {
+    "white": true
+   }
+  }
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "dur": 3.4,
+   "img": "p1",
+   "pos": [
+    540,
+    1160
+   ],
+   "zoom": [
+    0.92,
+    1.02
+   ],
+   "center": "center",
+   "lines": [
+    [
+     "Homiladorlikda milk",
+     70,
+     "teal"
+    ],
+    [
+     "*qonayaptimi*?",
+     84,
+     "coral"
+    ]
+   ]
+  },
+  {
+   "type": "stages",
+   "steps": [
+    {
+     "img": "p0",
+     "dur": 4.0,
+     "view": [
+      0.95,
+      "center"
+     ],
+     "badge": [
+      "GORMONLAR",
+      "purple"
+     ],
+     "lines": [
+      [
+       "Gormonlar milkni",
+       70,
+       "teal"
+      ],
+      [
+       "*sezgir* qiladi",
+       76,
+       "purple"
+      ]
+     ]
+    },
+    {
+     "img": "g1",
+     "dur": 4.4,
+     "view": [
+      1.4,
+      "crown"
+     ],
+     "badge": [
+      "YALLIG'LANISH",
+      "coral"
+     ],
+     "lines": [
+      [
+       "Milk *qizaradi*",
+       76,
+       "coral"
+      ],
+      [
+       "va tez qonaydi",
+       66,
+       "teal"
+      ]
+     ],
+     "fx": [
+      {
+       "kind": "glow",
+       "at": "gum",
+       "color": "coral",
+       "r": 140,
+       "delay": 0.8
+      }
+     ]
+    },
+    {
+     "img": "p2",
+     "dur": 4.4,
+     "view": [
+      0.95,
+      "center"
+     ],
+     "badge": [
+      "NIMA QILISH KERAK",
+      "teal"
+     ],
+     "lines": [
+      [
+       "Yumshoq cho'tka, ip va",
+       64,
+       "teal"
+      ],
+      [
+       "*stomatolog ko'rigi*",
+       72,
+       "teal"
+      ]
+     ],
+     "fx": [
+      {
+       "kind": "sparkle",
+       "at": "center"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "dur": 4.6,
+   "img": "p2",
+   "pos": [
+    540,
+    980
+   ],
+   "scale": 0.9,
+   "center": "center",
+   "lines": [
+    [
+     "Ko'rik homiladorlikda",
+     66,
+     "teal"
+    ],
+    [
+     "ham *xavfsiz*",
+     76,
+     "teal"
+    ]
+   ]
+  }
+ ],
+ "instagram": "Homiladorlik paytida milk qonayaptimi? 🤰\n\nHomiladorlikda gormonlar o'zgarishi milkni sezgir qiladi — u qizarib, tez qonashi mumkin. Tishni yumshoq cho'tka bilan kuniga 2 marta yuving, tish ipini unutmang. Stomatolog ko'rigi homiladorlik davrida ham xavfsiz va tavsiya etiladi — shifokoringizga homiladorligingizni ayting.\n\n💬 Bu ma'lumotni kimga ulashasiz?\n📍 Olmaliq\n\n⚠️ Ma'lumot uchun. Tashxis va davolashni shifokor belgilaydi.\n\n#olmaliq #almalyk #toshkentviloyati #stomatologiya #tishlar #sogliq #3d #ai_doxtir #onalar",
+ "num": 16
+}

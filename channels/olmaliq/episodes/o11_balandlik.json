@@ -1,0 +1,205 @@
+{
+ "id": "o11_balandlik",
+ "series": "Olmaliq sirlari",
+ "title": "Olmaliq dengiz sathidan qancha balandda",
+ "tags": [
+  "olmaliq",
+  "geografiya"
+ ],
+ "assets": {
+  "fly": {
+   "build": "geo",
+   "params": {
+    "target": "olmaliq",
+    "dist": 24,
+    "tilt": 18,
+    "heading": 20,
+    "size": [
+     1080,
+     1920
+    ],
+    "fly": {
+     "frames": 5,
+     "dist_to": 14,
+     "heading_to": 10,
+     "tilt_to": 26
+    },
+    "pins": [
+     {
+      "at": "olmaliq",
+      "name": "city",
+      "marker": true
+     }
+    ]
+   },
+   "samples": 14
+  },
+  "city": {
+   "build": "geo",
+   "params": {
+    "target": "olmaliq",
+    "dist": 7,
+    "tilt": 40,
+    "heading": 200,
+    "size": [
+     1080,
+     1920
+    ],
+    "pins": [
+     {
+      "at": "olmaliq",
+      "name": "city",
+      "marker": true
+     }
+    ]
+   },
+   "samples": 14
+  },
+  "qur": {
+   "build": "geo",
+   "params": {
+    "target": "qurama",
+    "dist": 12,
+    "tilt": 20,
+    "heading": 0,
+    "size": [
+     1080,
+     1920
+    ],
+    "exag": 1.8
+   },
+   "samples": 14
+  }
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "dur": 3.6,
+   "img": "fly",
+   "lines": [
+    [
+     "Olmaliq dengizdan",
+     74,
+     "teal"
+    ],
+    [
+     "qancha *balandda*?",
+     84,
+     "copper"
+    ]
+   ]
+  },
+  {
+   "type": "stages",
+   "steps": [
+    {
+     "img": "city",
+     "dur": 4.2,
+     "badge": [
+      "SHAHAR",
+      "teal"
+     ],
+     "lines": [
+      [
+       "Shahar markazi —",
+       72,
+       "teal"
+      ],
+      [
+       "*~520 metr*",
+       92,
+       "teal"
+      ]
+     ],
+     "zoom": [
+      1.0,
+      1.1
+     ],
+     "view": [
+      1.0,
+      "city"
+     ]
+    },
+    {
+     "img": "fly",
+     "dur": 4.2,
+     "badge": [
+      "VODIY",
+      "blue"
+     ],
+     "lines": [
+      [
+       "Ohangaron vodiysi",
+       70,
+       "teal"
+      ],
+      [
+       "*~500 metr*",
+       88,
+       "blue"
+      ]
+     ],
+     "zoom": [
+      1.1,
+      1.2
+     ],
+     "view": [
+      1.0,
+      "center"
+     ]
+    },
+    {
+     "img": "qur",
+     "dur": 4.6,
+     "badge": [
+      "TOG'LAR",
+      "copper"
+     ],
+     "lines": [
+      [
+       "Janubda Qurama —",
+       70,
+       "teal"
+      ],
+      [
+       "*2260 metrgacha*",
+       84,
+       "copper"
+      ]
+     ],
+     "zoom": [
+      1.0,
+      1.1
+     ],
+     "view": [
+      1.0,
+      "center"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "dur": 4.6,
+   "img": "city",
+   "zoom": [
+    1.1,
+    1.2
+   ],
+   "lines": [
+    [
+     "Siz yashaydigan joy",
+     66,
+     "teal"
+    ],
+    [
+     "*qancha* balandda?",
+     80,
+     "copper"
+    ]
+   ]
+  }
+ ],
+ "instagram": "Olmaliq dengiz sathidan qancha balandda? ⛰\n\nHaqiqiy relyef ma'lumotiga ko'ra, Olmaliq markazi dengiz sathidan taxminan 520 metr balandda, Ohangaron vodiysi — ~500 metr. Janubdagi Qurama tog'lari videodagi hududda 2260 metrgacha ko'tariladi.\n\n💬 Qurama tog'larining eng baland nuqtasiga chiqqanmisiz?\n📍 Olmaliq\n\nManba: Relyef: Copernicus DEM GLO-30 (loyiha hisob-kitobi), surat: Copernicus Sentinel-2 (2025)\n\n#olmaliq #almalyk #toshkentviloyati #olmaliqliklar #uzbekistan #3d #ai_olmaliq",
+ "num": 11
+}

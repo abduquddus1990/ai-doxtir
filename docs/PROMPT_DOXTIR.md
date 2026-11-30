@@ -49,6 +49,16 @@ Allaqachon mavjud mavzular (takrorlamang):
 - Sut tishini nega davolash kerak
 - Tishni to'g'ri yuvish
 - Gazli ichimlik tishga nima qiladi
+- Tish ipi nega kerak
+- Og'izdan noxush hid qayerdan
+- Sovuqdan tish nega sanchiydi
+- Bolani stomatologga qachon olib borish kerak
+- Tunda tish g'ijirlatish
+- Homiladorlik va milk
+- Sigaret tish va milkka nima qiladi
+- Tish cho'tkasini qachon almashtirish kerak
+- Ftorli pasta nima uchun kerak
+- Tish tushib ketsa nima qilish kerak
 
 Namuna epizodlar (format va uslub aynan shunday bo'lsin):
 ```json

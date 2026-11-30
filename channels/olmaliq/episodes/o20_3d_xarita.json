@@ -1,0 +1,198 @@
+{
+ "id": "o20_3d_xarita",
+ "series": "Olmaliq sirlari",
+ "title": "Bu 3D xarita qanday yasalgan",
+ "tags": [
+  "olmaliq",
+  "texnologiya"
+ ],
+ "assets": {
+  "fly": {
+   "build": "geo",
+   "params": {
+    "target": "olmaliq",
+    "dist": 28,
+    "tilt": 20,
+    "heading": 330,
+    "size": [
+     1080,
+     1920
+    ],
+    "fly": {
+     "frames": 5,
+     "dist_to": 16,
+     "heading_to": 345,
+     "tilt_to": 30
+    },
+    "pins": [
+     {
+      "at": "olmaliq",
+      "name": "city",
+      "marker": true
+     }
+    ]
+   },
+   "samples": 14
+  },
+  "top": {
+   "build": "geo",
+   "params": {
+    "target": "karyer",
+    "dist": 9,
+    "tilt": 85,
+    "heading": 180,
+    "size": [
+     1080,
+     1920
+    ]
+   },
+   "samples": 14
+  },
+  "side": {
+   "build": "geo",
+   "params": {
+    "target": "karyer",
+    "dist": 6,
+    "tilt": 22,
+    "heading": 120,
+    "size": [
+     1080,
+     1920
+    ],
+    "exag": 2.0
+   },
+   "samples": 14
+  }
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "dur": 3.6,
+   "img": "fly",
+   "lines": [
+    [
+     "Bu *haqiqiy* Olmaliq",
+     80,
+     "teal"
+    ],
+    [
+     "Qanday yasaldi?",
+     72,
+     "teal"
+    ]
+   ]
+  },
+  {
+   "type": "stages",
+   "steps": [
+    {
+     "img": "top",
+     "dur": 4.2,
+     "badge": [
+      "1 · SURAT",
+      "teal"
+     ],
+     "lines": [
+      [
+       "Sentinel-2",
+       76,
+       "teal"
+      ],
+      [
+       "sun'iy yo'ldosh *surati*",
+       70,
+       "teal"
+      ]
+     ],
+     "zoom": [
+      1.0,
+      1.1
+     ],
+     "view": [
+      1.0,
+      "center"
+     ]
+    },
+    {
+     "img": "side",
+     "dur": 4.4,
+     "badge": [
+      "2 · RELYEF",
+      "copper"
+     ],
+     "lines": [
+      [
+       "Har *30 metr*dagi",
+       76,
+       "copper"
+      ],
+      [
+       "balandlik ma'lumoti",
+       66,
+       "teal"
+      ]
+     ],
+     "zoom": [
+      1.0,
+      1.1
+     ],
+     "view": [
+      1.0,
+      "center"
+     ]
+    },
+    {
+     "img": "fly",
+     "dur": 4.4,
+     "badge": [
+      "3 · BLENDER",
+      "amber"
+     ],
+     "lines": [
+      [
+       "Kompyuterda *3D* qilib",
+       72,
+       "amber"
+      ],
+      [
+       "birlashtiriladi",
+       66,
+       "teal"
+      ]
+     ],
+     "zoom": [
+      1.1,
+      1.2
+     ],
+     "view": [
+      1.0,
+      "center"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "dur": 4.6,
+   "img": "top",
+   "zoom": [
+    1.1,
+    1.2
+   ],
+   "lines": [
+    [
+     "Keyingi videoda",
+     70,
+     "teal"
+    ],
+    [
+     "*qayerni* ko'rsatay?",
+     76,
+     "copper"
+    ]
+   ]
+  }
+ ],
+ "instagram": "Bu videodagi Olmaliq — haqiqiy. Qanday yasalgan? 🛰\n\n1) Sentinel-2 sun'iy yo'ldoshining 10 metrlik surati. 2) Copernicus DEM — har 30 metrdagi balandlik ma'lumoti. 3) Ikkalasi Blender dasturida 3D landshaftga birlashtiriladi va kamera uni aylanib chiqadi.\n\n💬 Keyingi videoda Olmaliqning qaysi joyini ko'rsataylik?\n📍 Olmaliq\n\nManba: Copernicus Sentinel-2, Copernicus DEM GLO-30, Blender\n\n#olmaliq #almalyk #toshkentviloyati #olmaliqliklar #uzbekistan #3d #ai_olmaliq #texnologiya",
+ "num": 20
+}

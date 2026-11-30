@@ -1,0 +1,211 @@
+{
+ "id": "e14_bola_korigi",
+ "series": "Tish sirlari",
+ "title": "Bolani stomatologga qachon olib borish kerak",
+ "tags": [
+  "stomatologiya",
+  "bolalar"
+ ],
+ "assets": {
+  "b0": {
+   "build": "section",
+   "params": {
+    "baby": true,
+    "germ": true
+   }
+  },
+  "b1": {
+   "build": "section",
+   "params": {
+    "baby": true,
+    "germ": true,
+    "caries": 1
+   }
+  },
+  "b2": {
+   "build": "section",
+   "params": {
+    "baby": true,
+    "germ": true,
+    "caries": 1,
+    "fill": true
+   }
+  },
+  "candy": {
+   "build": "sprite",
+   "params": {
+    "kind": "candy"
+   },
+   "samples": 24
+  },
+  "sugar": {
+   "build": "sprite",
+   "params": {
+    "kind": "sugar"
+   },
+   "samples": 24
+  }
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "dur": 3.4,
+   "img": "b0",
+   "pos": [
+    540,
+    1160
+   ],
+   "zoom": [
+    1.2,
+    1.35
+   ],
+   "center": "crown",
+   "lines": [
+    [
+     "Bolani stomatologga",
+     70,
+     "teal"
+    ],
+    [
+     "*qachon* olib borish",
+     80,
+     "teal"
+    ],
+    [
+     "kerak?",
+     70,
+     "teal"
+    ]
+   ]
+  },
+  {
+   "type": "stages",
+   "steps": [
+    {
+     "img": "b0",
+     "dur": 4.2,
+     "view": [
+      1.3,
+      "crown"
+     ],
+     "badge": [
+      "BIRINCHI TISH",
+      "teal"
+     ],
+     "lines": [
+      [
+       "Birinchi tish chiqqach,",
+       66,
+       "teal"
+      ],
+      [
+       "*1 yoshgacha* ko'rik",
+       76,
+       "teal"
+      ]
+     ],
+     "fx": [
+      {
+       "kind": "label",
+       "at": "germ",
+       "text": "Doimiy tish",
+       "color": "teal",
+       "to": [
+        330,
+        1180
+       ],
+       "delay": 1.0
+      }
+     ]
+    },
+    {
+     "img": "b1",
+     "dur": 4.2,
+     "view": [
+      1.6,
+      "crown"
+     ],
+     "badge": [
+      "NEGA?",
+      "amber"
+     ],
+     "lines": [
+      [
+       "Sut tishida karies",
+       70,
+       "teal"
+      ],
+      [
+       "*tez* rivojlanadi",
+       76,
+       "amber"
+      ]
+     ],
+     "fx": [
+      {
+       "kind": "ring",
+       "at": "car1",
+       "color": "amber",
+       "delay": 0.8
+      }
+     ]
+    },
+    {
+     "img": "b2",
+     "dur": 4.4,
+     "view": [
+      1.5,
+      "crown"
+     ],
+     "badge": [
+      "ERTA KO'RIK",
+      "teal"
+     ],
+     "lines": [
+      [
+       "Erta aniqlansa —",
+       72,
+       "teal"
+      ],
+      [
+       "*oson* davolanadi",
+       76,
+       "teal"
+      ]
+     ],
+     "fx": [
+      {
+       "kind": "sparkle",
+       "at": "crown"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "dur": 4.6,
+   "img": "b2",
+   "pos": [
+    540,
+    980
+   ],
+   "scale": 1.1,
+   "center": "crown",
+   "lines": [
+    [
+     "Bolangiz *qachon*",
+     72,
+     "teal"
+    ],
+    [
+     "ko'rikda bo'lgan?",
+     66,
+     "teal"
+    ]
+   ]
+  }
+ ],
+ "instagram": "Bolani stomatologga qachon olib borish kerak? 👶\n\nMutaxassislar birinchi ko'rikni birinchi tish chiqqanda yoki 1 yoshgacha o'tkazishni tavsiya qiladi. Sut tishida karies tez rivojlanadi, uning ostida esa doimiy tish kurtagi bor. Erta ko'rik — og'riqsiz va oson davolash.\n\n💬 Bolangizning birinchi ko'rigi necha yoshda bo'lgan?\n📍 Olmaliq\n\n⚠️ Ma'lumot uchun. Tashxis va davolashni shifokor belgilaydi.\n\n#olmaliq #almalyk #toshkentviloyati #stomatologiya #tishlar #sogliq #3d #ai_doxtir #bolalar",
+ "num": 14
+}

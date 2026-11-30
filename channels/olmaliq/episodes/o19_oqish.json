@@ -1,0 +1,203 @@
+{
+ "id": "o19_oqish",
+ "series": "Olmaliq sirlari",
+ "title": "Olmaliqda qayerda o'qish mumkin",
+ "tags": [
+  "olmaliq",
+  "talim"
+ ],
+ "assets": {
+  "fly": {
+   "build": "geo",
+   "params": {
+    "target": "olmaliq",
+    "dist": 18,
+    "tilt": 30,
+    "heading": 200,
+    "size": [
+     1080,
+     1920
+    ],
+    "fly": {
+     "frames": 5,
+     "dist_to": 9,
+     "heading_to": 215,
+     "tilt_to": 45
+    },
+    "pins": [
+     {
+      "at": "olmaliq",
+      "name": "city",
+      "marker": true
+     }
+    ]
+   },
+   "samples": 14
+  },
+  "city": {
+   "build": "geo",
+   "params": {
+    "target": "olmaliq",
+    "dist": 5,
+    "tilt": 45,
+    "heading": 230,
+    "size": [
+     1080,
+     1920
+    ]
+   },
+   "samples": 14
+  },
+  "kar": {
+   "build": "geo",
+   "params": {
+    "target": "karyer",
+    "dist": 6,
+    "tilt": 45,
+    "heading": 160,
+    "size": [
+     1080,
+     1920
+    ],
+    "exag": 1.3
+   },
+   "samples": 14
+  }
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "dur": 3.6,
+   "img": "fly",
+   "lines": [
+    [
+     "Olmaliqda",
+     76,
+     "teal"
+    ],
+    [
+     "*oliy ta'lim*",
+     86,
+     "teal"
+    ],
+    [
+     "bormi?",
+     72,
+     "teal"
+    ]
+   ]
+  },
+  {
+   "type": "stages",
+   "steps": [
+    {
+     "img": "city",
+     "dur": 4.2,
+     "badge": [
+      "MISIS FILIALI",
+      "teal"
+     ],
+     "lines": [
+      [
+       "Shaharda *MISIS*",
+       80,
+       "teal"
+      ],
+      [
+       "filiali faoliyat yuritadi",
+       62,
+       "teal"
+      ]
+     ],
+     "zoom": [
+      1.0,
+      1.1
+     ],
+     "view": [
+      1.0,
+      "center"
+     ]
+    },
+    {
+     "img": "kar",
+     "dur": 4.2,
+     "badge": [
+      "YO'NALISH",
+      "copper"
+     ],
+     "lines": [
+      [
+       "Kon ishi va",
+       72,
+       "teal"
+      ],
+      [
+       "*metallurgiya*",
+       84,
+       "copper"
+      ]
+     ],
+     "zoom": [
+      1.0,
+      1.1
+     ],
+     "view": [
+      1.0,
+      "center"
+     ]
+    },
+    {
+     "img": "fly",
+     "dur": 4.4,
+     "badge": [
+      "IMKONIYAT",
+      "amber"
+     ],
+     "lines": [
+      [
+       "O'qish va ish —",
+       72,
+       "teal"
+      ],
+      [
+       "*bir shaharda*",
+       80,
+       "amber"
+      ]
+     ],
+     "zoom": [
+      1.1,
+      1.2
+     ],
+     "view": [
+      1.0,
+      "center"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "dur": 4.6,
+   "img": "city",
+   "zoom": [
+    1.1,
+    1.2
+   ],
+   "lines": [
+    [
+     "Qaysi *yo'nalish*",
+     76,
+     "teal"
+    ],
+    [
+     "sizga qiziq?",
+     70,
+     "teal"
+    ]
+   ]
+  }
+ ],
+ "instagram": "Olmaliqda oliy ta'lim olish mumkinmi? 🎓\n\nOlmaliqda NITU MISIS filiali faoliyat yuritadi — kon ishi va metallurgiya yo'nalishlarida mutaxassislar tayyorlanadi. Qabul shartlari va yo'nalishlar ro'yxatini filialning rasmiy manbalaridan aniqlang.\n\n💬 Farzandingiz qaysi kasbni tanlashini xohlaysiz?\n📍 Olmaliq\n\nManba: docs: OLMALIQ_SSENARIYLAR. Sun'iy yo'ldosh: Copernicus Sentinel-2 (2025), relyef: Copernicus DEM\n\n#olmaliq #almalyk #toshkentviloyati #olmaliqliklar #uzbekistan #3d #ai_olmaliq #talim",
+ "num": 19
+}

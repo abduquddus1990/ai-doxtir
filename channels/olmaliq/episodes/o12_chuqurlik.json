@@ -1,0 +1,193 @@
+{
+ "id": "o12_chuqurlik",
+ "series": "Olmaliq sirlari",
+ "title": "Qalmoqqir karyeri qanchalik chuqur",
+ "tags": [
+  "olmaliq",
+  "kon"
+ ],
+ "assets": {
+  "fly": {
+   "build": "geo",
+   "params": {
+    "target": "karyer",
+    "dist": 13,
+    "tilt": 28,
+    "heading": 200,
+    "size": [
+     1080,
+     1920
+    ],
+    "fly": {
+     "frames": 5,
+     "dist_to": 5,
+     "heading_to": 175,
+     "tilt_to": 42
+    },
+    "exag": 1.3
+   },
+   "samples": 14
+  },
+  "near": {
+   "build": "geo",
+   "params": {
+    "target": "karyer",
+    "dist": 3.5,
+    "tilt": 35,
+    "heading": 140,
+    "size": [
+     1080,
+     1920
+    ],
+    "exag": 1.3
+   },
+   "samples": 14
+  },
+  "top": {
+   "build": "geo",
+   "params": {
+    "target": "karyer",
+    "dist": 5.5,
+    "tilt": 75,
+    "heading": 180,
+    "size": [
+     1080,
+     1920
+    ],
+    "exag": 1.3
+   },
+   "samples": 14
+  }
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "dur": 3.6,
+   "img": "fly",
+   "lines": [
+    [
+     "Qalmoqqir karyeri",
+     74,
+     "teal"
+    ],
+    [
+     "qanchalik *chuqur*?",
+     84,
+     "copper"
+    ]
+   ]
+  },
+  {
+   "type": "stages",
+   "steps": [
+    {
+     "img": "top",
+     "dur": 4.2,
+     "badge": [
+      "O'LCHAYMIZ",
+      "teal"
+     ],
+     "lines": [
+      [
+       "Sun'iy yo'ldosh",
+       70,
+       "teal"
+      ],
+      [
+       "relyef ma'lumoti bilan",
+       64,
+       "teal"
+      ]
+     ],
+     "zoom": [
+      1.0,
+      1.1
+     ],
+     "view": [
+      1.0,
+      "center"
+     ]
+    },
+    {
+     "img": "near",
+     "dur": 4.4,
+     "badge": [
+      "CHUQURLIK",
+      "copper"
+     ],
+     "lines": [
+      [
+       "Chetidan tubigacha",
+       70,
+       "teal"
+      ],
+      [
+       "*~500 metr*",
+       92,
+       "copper"
+      ]
+     ],
+     "zoom": [
+      1.0,
+      1.15
+     ],
+     "view": [
+      1.0,
+      "center"
+     ]
+    },
+    {
+     "img": "near",
+     "dur": 4.4,
+     "badge": [
+      "TASAVVUR QILING",
+      "coral"
+     ],
+     "lines": [
+      [
+       "*Eyfel minorasi* (330 m)",
+       66,
+       "coral"
+      ],
+      [
+       "ichida ko'rinmay qoladi",
+       62,
+       "teal"
+      ]
+     ],
+     "zoom": [
+      1.15,
+      1.25
+     ],
+     "view": [
+      1.0,
+      "center"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "dur": 4.6,
+   "img": "top",
+   "zoom": [
+    1.1,
+    1.2
+   ],
+   "lines": [
+    [
+     "Bu chuqurlik sizni",
+     66,
+     "teal"
+    ],
+    [
+     "*hayratlantirdimi*?",
+     80,
+     "copper"
+    ]
+   ]
+  }
+ ],
+ "instagram": "Qalmoqqir karyeri qanchalik chuqur? 🕳\n\nHaqiqiy relyef ma'lumotiga ko'ra, karyer chetidan tubigacha farq taxminan 500 metr. Taqqoslash uchun: Eyfel minorasi ~330 metr — u karyer ichida ko'rinmay qolardi. (Relyef ma'lumoti bir necha yil oldingi holatni ko'rsatadi; karyer chuqurlashib bormoqda.)\n\n💬 Karyerni tepadan ko'rganmisiz?\n📍 Olmaliq\n\nManba: Relyef: Copernicus DEM GLO-30 (loyiha hisob-kitobi), surat: Copernicus Sentinel-2 (2025)\n\n#olmaliq #almalyk #toshkentviloyati #olmaliqliklar #uzbekistan #3d #ai_olmaliq",
+ "num": 12
+}

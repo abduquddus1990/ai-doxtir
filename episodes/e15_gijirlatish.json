@@ -1,0 +1,183 @@
+{
+ "id": "e15_gijirlatish",
+ "series": "Tish sirlari",
+ "title": "Tunda tish g'ijirlatish",
+ "tags": [
+  "stomatologiya"
+ ],
+ "assets": {
+  "m0": {
+   "build": "molar",
+   "params": {}
+  },
+  "s0": {
+   "build": "section",
+   "params": {}
+  },
+  "s1": {
+   "build": "section",
+   "params": {
+    "enamel_scale": 0.82,
+    "den_scale": 0.86
+   }
+  },
+  "s2": {
+   "build": "section",
+   "params": {}
+  }
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "dur": 3.4,
+   "img": "m0",
+   "pos": [
+    540,
+    1170
+   ],
+   "zoom": [
+    1.05,
+    1.2
+   ],
+   "center": "crown",
+   "lines": [
+    [
+     "Tunda tishingizni",
+     72,
+     "teal"
+    ],
+    [
+     "*g'ijirlatasizmi*?",
+     84,
+     "coral"
+    ]
+   ]
+  },
+  {
+   "type": "stages",
+   "steps": [
+    {
+     "img": "s0",
+     "dur": 4.0,
+     "view": [
+      1.5,
+      "crown"
+     ],
+     "badge": [
+      "BRUKSIZM",
+      "amber"
+     ],
+     "lines": [
+      [
+       "Ko'pchilik buni",
+       70,
+       "teal"
+      ],
+      [
+       "*bilmaydi* ham",
+       76,
+       "amber"
+      ]
+     ],
+     "fx": [
+      {
+       "kind": "shake"
+      },
+      {
+       "kind": "bolts",
+       "at": "top",
+       "color": "amber"
+      }
+     ]
+    },
+    {
+     "img": "s1",
+     "dur": 4.4,
+     "view": [
+      1.6,
+      "crown"
+     ],
+     "badge": [
+      "OQIBATI",
+      "coral"
+     ],
+     "lines": [
+      [
+       "*Emal* yeyiladi,",
+       76,
+       "coral"
+      ],
+      [
+       "jag' og'riydi",
+       66,
+       "teal"
+      ]
+     ],
+     "fx": [
+      {
+       "kind": "ring",
+       "at": "enamel",
+       "color": "coral",
+       "delay": 0.8
+      }
+     ]
+    },
+    {
+     "img": "s2",
+     "dur": 4.4,
+     "view": [
+      1.5,
+      "crown"
+     ],
+     "badge": [
+      "YECHIM",
+      "teal"
+     ],
+     "lines": [
+      [
+       "Stomatolog *tungi kapa*",
+       66,
+       "teal"
+      ],
+      [
+       "tavsiya qilishi mumkin",
+       62,
+       "teal"
+      ]
+     ],
+     "fx": [
+      {
+       "kind": "sparkle",
+       "at": "crown"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "dur": 4.6,
+   "img": "s2",
+   "pos": [
+    540,
+    980
+   ],
+   "scale": 1.0,
+   "center": "crown",
+   "lines": [
+    [
+     "Ertalab jag' *og'risa* —",
+     66,
+     "teal"
+    ],
+    [
+     "ko'rikdan o'ting",
+     62,
+     "teal"
+    ]
+   ]
+  }
+ ],
+ "instagram": "Tunda tishingizni g'ijirlatasizmi? 😬\n\nBruksizm — tunda tishlarni qisish va g'ijirlatish. Ko'pchilik buni bilmaydi: belgilari — ertalab jag' og'rig'i, bosh og'rig'i, yeyilgan emal. Stomatolog sababini aniqlab, maxsus tungi kapa tavsiya qilishi mumkin.\n\n💬 Yaqinlaringiz tunda tish g'ijirlatishingizni aytganmi?\n📍 Olmaliq\n\n⚠️ Ma'lumot uchun. Tashxis va davolashni shifokor belgilaydi.\n\n#olmaliq #almalyk #toshkentviloyati #stomatologiya #tishlar #sogliq #3d #ai_doxtir",
+ "num": 15
+}

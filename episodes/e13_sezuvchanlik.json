@@ -1,0 +1,224 @@
+{
+ "id": "e13_sezuvchanlik",
+ "series": "Tish sirlari",
+ "title": "Sovuqdan tish nega sanchiydi",
+ "tags": [
+  "stomatologiya"
+ ],
+ "assets": {
+  "s0": {
+   "build": "section",
+   "params": {}
+  },
+  "s1": {
+   "build": "section",
+   "params": {
+    "gum": "recede",
+    "bone_drop": 0.3
+   }
+  },
+  "s2": {
+   "build": "section",
+   "params": {
+    "enamel_scale": 0.88,
+    "den_scale": 0.86
+   }
+  },
+  "s3": {
+   "build": "section",
+   "params": {}
+  }
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "dur": 3.4,
+   "img": "s1",
+   "pos": [
+    540,
+    1160
+   ],
+   "zoom": [
+    1.2,
+    1.35
+   ],
+   "center": "crown",
+   "lines": [
+    [
+     "Sovuq suvdan",
+     76,
+     "teal"
+    ],
+    [
+     "tish *sanchiydimi*?",
+     84,
+     "blue"
+    ]
+   ]
+  },
+  {
+   "type": "stages",
+   "steps": [
+    {
+     "img": "s0",
+     "dur": 4.0,
+     "view": [
+      1.2,
+      "crown"
+     ],
+     "badge": [
+      "HIMOYA",
+      "teal"
+     ],
+     "lines": [
+      [
+       "*Emal* va milk",
+       76,
+       "teal"
+      ],
+      [
+       "tishni himoya qiladi",
+       66,
+       "teal"
+      ]
+     ],
+     "fx": [
+      {
+       "kind": "label",
+       "at": "enamel",
+       "text": "Emal",
+       "color": "teal",
+       "to": [
+        330,
+        700
+       ],
+       "delay": 0.8
+      }
+     ]
+    },
+    {
+     "img": "s1",
+     "dur": 4.4,
+     "view": [
+      1.2,
+      "crown"
+     ],
+     "badge": [
+      "1 · MILK PASAYSA",
+      "amber"
+     ],
+     "lines": [
+      [
+       "*Ildiz* ochilib qoladi",
+       72,
+       "amber"
+      ]
+     ],
+     "fx": [
+      {
+       "kind": "ring",
+       "at": "gum",
+       "color": "amber",
+       "delay": 0.8
+      },
+      {
+       "kind": "bolts",
+       "at": "gum",
+       "color": "blue"
+      }
+     ]
+    },
+    {
+     "img": "s2",
+     "dur": 4.2,
+     "view": [
+      1.6,
+      "crown"
+     ],
+     "badge": [
+      "2 · EMAL YEYILSA",
+      "coral"
+     ],
+     "lines": [
+      [
+       "Sovuq *nervgacha*",
+       76,
+       "coral"
+      ],
+      [
+       "yetib boradi",
+       66,
+       "teal"
+      ]
+     ],
+     "fx": [
+      {
+       "kind": "bolts",
+       "at": "pulp",
+       "color": "blue",
+       "r": 220
+      },
+      {
+       "kind": "shake"
+      }
+     ]
+    },
+    {
+     "img": "s3",
+     "dur": 4.4,
+     "view": [
+      1.2,
+      "crown"
+     ],
+     "badge": [
+      "YECHIM",
+      "teal"
+     ],
+     "lines": [
+      [
+       "Maxsus *pasta*, yumshoq cho'tka",
+       60,
+       "teal"
+      ],
+      [
+       "va stomatolog ko'rigi",
+       62,
+       "teal"
+      ]
+     ],
+     "fx": [
+      {
+       "kind": "sparkle",
+       "at": "crown"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "dur": 4.6,
+   "img": "s3",
+   "pos": [
+    540,
+    980
+   ],
+   "scale": 1.0,
+   "center": "crown",
+   "lines": [
+    [
+     "Sanchiq — *signal*,",
+     76,
+     "teal"
+    ],
+    [
+     "e'tiborsiz qoldirmang",
+     60,
+     "teal"
+    ]
+   ]
+  }
+ ],
+ "instagram": "Sovuq suv ichganda tishingiz sanchiydimi? 🥶\n\nKo'pincha sababi: milk pasayib tish ildizi ochilib qoladi yoki emal yeyiladi — sovuq nervgacha tez yetadi. Sezuvchan tishlar uchun maxsus pasta, yumshoq cho'tka yordam beradi, tishni qattiq ishqalamang. Sanchiq karies belgisi ham bo'lishi mumkin — sababini stomatolog aniqlaydi.\n\n💬 Sizda ham sovuqdan sanchiq bo'ladimi?\n📍 Olmaliq\n\n⚠️ Ma'lumot uchun. Tashxis va davolashni shifokor belgilaydi.\n\n#olmaliq #almalyk #toshkentviloyati #stomatologiya #tishlar #sogliq #3d #ai_doxtir",
+ "num": 13
+}

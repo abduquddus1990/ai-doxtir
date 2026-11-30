@@ -1,0 +1,191 @@
+{
+ "id": "o13_vodiy",
+ "series": "Olmaliq sirlari",
+ "title": "Ohangaron vodiysi kosmosdan",
+ "tags": [
+  "olmaliq",
+  "geografiya",
+  "tabiat"
+ ],
+ "assets": {
+  "fly": {
+   "build": "geo",
+   "params": {
+    "target": "ohangaron",
+    "dist": 22,
+    "tilt": 22,
+    "heading": 340,
+    "size": [
+     1080,
+     1920
+    ],
+    "fly": {
+     "frames": 5,
+     "dist_to": 12,
+     "heading_to": 0,
+     "tilt_to": 32
+    }
+   },
+   "samples": 14
+  },
+  "low": {
+   "build": "geo",
+   "params": {
+    "target": "ohangaron",
+    "dist": 5,
+    "tilt": 30,
+    "heading": 200,
+    "size": [
+     1080,
+     1920
+    ]
+   },
+   "samples": 14
+  },
+  "top": {
+   "build": "geo",
+   "params": {
+    "target": "ohangaron",
+    "dist": 8,
+    "tilt": 70,
+    "heading": 180,
+    "size": [
+     1080,
+     1920
+    ]
+   },
+   "samples": 14
+  }
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "dur": 3.6,
+   "img": "fly",
+   "lines": [
+    [
+     "Olmaliqning *yashil*",
+     80,
+     "green"
+    ],
+    [
+     "tasmasi",
+     76,
+     "teal"
+    ]
+   ]
+  },
+  {
+   "type": "stages",
+   "steps": [
+    {
+     "img": "top",
+     "dur": 4.2,
+     "badge": [
+      "OHANGARON VODIYSI",
+      "teal"
+     ],
+     "lines": [
+      [
+       "Daryo bo'ylab",
+       72,
+       "teal"
+      ],
+      [
+       "*dalalar* va bog'lar",
+       76,
+       "green"
+      ]
+     ],
+     "zoom": [
+      1.0,
+      1.1
+     ],
+     "view": [
+      1.0,
+      "center"
+     ]
+    },
+    {
+     "img": "low",
+     "dur": 4.4,
+     "badge": [
+      "SUV",
+      "blue"
+     ],
+     "lines": [
+      [
+       "Suv bor joyda —",
+       72,
+       "teal"
+      ],
+      [
+       "*hayot* bor",
+       84,
+       "blue"
+      ]
+     ],
+     "zoom": [
+      1.0,
+      1.15
+     ],
+     "view": [
+      1.0,
+      "center"
+     ]
+    },
+    {
+     "img": "fly",
+     "dur": 4.4,
+     "badge": [
+      "SHAHAR YONIDA",
+      "copper"
+     ],
+     "lines": [
+      [
+       "Shahar vodiyning",
+       70,
+       "teal"
+      ],
+      [
+       "*janubiy* chetida",
+       76,
+       "copper"
+      ]
+     ],
+     "zoom": [
+      1.1,
+      1.2
+     ],
+     "view": [
+      1.0,
+      "center"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "dur": 4.6,
+   "img": "top",
+   "zoom": [
+    1.1,
+    1.2
+   ],
+   "lines": [
+    [
+     "Vodiyda sizning",
+     70,
+     "teal"
+    ],
+    [
+     "*bog'ingiz* bormi?",
+     80,
+     "green"
+    ]
+   ]
+  }
+ ],
+ "instagram": "Kosmosdan Olmaliqning yashil tasmasi ko'rinadi 🌿\n\nBu — Ohangaron daryosi vodiysi. Sun'iy yo'ldosh suratida dalalar va bog'lar daryo bo'ylab yashil tasma bo'lib cho'zilgan, atrofidagi qir-adirlar esa quruq. Olmaliq shu vodiyning janubiy chetida joylashgan.\n\n💬 Vodiyda bog'ingiz yoki dalangiz bormi?\n📍 Olmaliq\n\nManba: Relyef: Copernicus DEM GLO-30 (loyiha hisob-kitobi), surat: Copernicus Sentinel-2 (2025)\n\n#olmaliq #almalyk #toshkentviloyati #olmaliqliklar #uzbekistan #3d #ai_olmaliq",
+ "num": 13
+}

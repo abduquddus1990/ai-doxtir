@@ -1,0 +1,200 @@
+{
+ "id": "o15_dumba",
+ "series": "Olmaliq sirlari",
+ "title": "Kosmosdan ko'rinadigan ulkan hovuzlar",
+ "tags": [
+  "olmaliq",
+  "kon"
+ ],
+ "assets": {
+  "fly": {
+   "build": "geo",
+   "params": {
+    "target": "dumba",
+    "dist": 16,
+    "tilt": 28,
+    "heading": 200,
+    "size": [
+     1080,
+     1920
+    ],
+    "fly": {
+     "frames": 5,
+     "dist_to": 8,
+     "heading_to": 185,
+     "tilt_to": 45
+    }
+   },
+   "samples": 14
+  },
+  "top": {
+   "build": "geo",
+   "params": {
+    "target": "dumba",
+    "dist": 6,
+    "tilt": 75,
+    "heading": 180,
+    "size": [
+     1080,
+     1920
+    ]
+   },
+   "samples": 14
+  },
+  "ctx": {
+   "build": "geo",
+   "params": {
+    "target": [
+     69.5,
+     40.8
+    ],
+    "dist": 14,
+    "tilt": 30,
+    "heading": 210,
+    "size": [
+     1080,
+     1920
+    ],
+    "pins": [
+     {
+      "at": "olmaliq",
+      "name": "city",
+      "marker": true
+     }
+    ]
+   },
+   "samples": 14
+  }
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "dur": 3.6,
+   "img": "fly",
+   "lines": [
+    [
+     "Kosmosdan ko'rinadigan",
+     70,
+     "teal"
+    ],
+    [
+     "*ulkan hovuz*",
+     86,
+     "teal"
+    ],
+    [
+     "nima?",
+     72,
+     "teal"
+    ]
+   ]
+  },
+  {
+   "type": "stages",
+   "steps": [
+    {
+     "img": "top",
+     "dur": 4.4,
+     "badge": [
+      "CHIQINDI OMBORI",
+      "copper"
+     ],
+     "lines": [
+      [
+       "Bu — boyitishdan",
+       70,
+       "teal"
+      ],
+      [
+       "keyingi *chiqindi* ombori",
+       66,
+       "copper"
+      ]
+     ],
+     "zoom": [
+      1.0,
+      1.1
+     ],
+     "view": [
+      1.0,
+      "center"
+     ]
+    },
+    {
+     "img": "top",
+     "dur": 4.2,
+     "badge": [
+      "QANDAY?",
+      "teal"
+     ],
+     "lines": [
+      [
+       "Metall ajratilgach",
+       70,
+       "teal"
+      ],
+      [
+       "*maydalangan tosh* qoladi",
+       66,
+       "teal"
+      ]
+     ],
+     "zoom": [
+      1.1,
+      1.2
+     ],
+     "view": [
+      1.0,
+      "center"
+     ]
+    },
+    {
+     "img": "ctx",
+     "dur": 4.4,
+     "badge": [
+      "NAZORAT",
+      "amber"
+     ],
+     "lines": [
+      [
+       "Bunday omborlar",
+       70,
+       "teal"
+      ],
+      [
+       "*maxsus nazoratda* turadi",
+       66,
+       "amber"
+      ]
+     ],
+     "zoom": [
+      1.0,
+      1.1
+     ],
+     "view": [
+      1.0,
+      "center"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "dur": 4.6,
+   "img": "top",
+   "zoom": [
+    1.1,
+    1.2
+   ],
+   "lines": [
+    [
+     "Buni bilarmidingiz?",
+     76,
+     "teal"
+    ]
+   ]
+  }
+ ],
+ "instagram": "Kosmosdan ko'rinadigan ulkan hovuz nima? 🛰\n\nSun'iy yo'ldosh suratida shahar g'arbida ulkan kulrang maydon va suv ko'rinadi. Bu — boyitish fabrikasidan keyin qoladigan chiqindi (maydalangan tosh va suv aralashmasi) ombori. Rudadan metall ajratib olingach, qolgan jinslar shunday maxsus omborlarda saqlanadi.\n\n💬 Bu joyni ko'rganmisiz?\n📍 Olmaliq\n\nManba: Relyef: Copernicus DEM GLO-30 (loyiha hisob-kitobi), surat: Copernicus Sentinel-2 (2025)\n\n#olmaliq #almalyk #toshkentviloyati #olmaliqliklar #uzbekistan #3d #ai_olmaliq",
+ "num": 15
+}

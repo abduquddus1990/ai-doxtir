@@ -71,6 +71,16 @@ Allaqachon mavjud mavzular (takrorlamang):
 - Olmaliq: 1951 va bugun
 - Olmaliq misi dunyo xaritasida
 - Olmaliq 2028-yilda
+- Olmaliq dengiz sathidan qancha balandda
+- Qalmoqqir karyeri qanchalik chuqur
+- Ohangaron vodiysi kosmosdan
+- Qurama tog'lari
+- Kosmosdan ko'rinadigan ulkan hovuzlar
+- Olmaliq kosmosdan qanday ko'rinadi
+- Shahardan karyergacha qancha
+- Kombinatda qanday kasblar bor
+- Olmaliqda qayerda o'qish mumkin
+- Bu 3D xarita qanday yasalgan
 
 Namuna epizodlar (format va uslub aynan shunday bo'lsin):
 ```json

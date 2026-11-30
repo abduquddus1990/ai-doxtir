@@ -1,0 +1,213 @@
+{
+ "id": "o17_masofa",
+ "series": "Olmaliq sirlari",
+ "title": "Shahardan karyergacha qancha",
+ "tags": [
+  "olmaliq",
+  "geografiya"
+ ],
+ "assets": {
+  "both": {
+   "build": "geo",
+   "params": {
+    "target": [
+     69.62,
+     40.836
+    ],
+    "dist": 16,
+    "tilt": 40,
+    "heading": 200,
+    "size": [
+     1080,
+     1920
+    ],
+    "pins": [
+     {
+      "at": "olmaliq",
+      "name": "city",
+      "marker": true
+     },
+     {
+      "at": "karyer",
+      "name": "pit",
+      "marker": true
+     }
+    ]
+   },
+   "samples": 14
+  },
+  "fly": {
+   "build": "geo",
+   "params": {
+    "target": [
+     69.62,
+     40.836
+    ],
+    "dist": 24,
+    "tilt": 25,
+    "heading": 230,
+    "size": [
+     1080,
+     1920
+    ],
+    "fly": {
+     "frames": 5,
+     "dist_to": 14,
+     "heading_to": 210,
+     "tilt_to": 38
+    }
+   },
+   "samples": 14
+  },
+  "kar": {
+   "build": "geo",
+   "params": {
+    "target": "karyer",
+    "dist": 5,
+    "tilt": 40,
+    "heading": 160,
+    "size": [
+     1080,
+     1920
+    ],
+    "exag": 1.3
+   },
+   "samples": 14
+  }
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "dur": 3.6,
+   "img": "fly",
+   "lines": [
+    [
+     "Shahardan karyergacha",
+     70,
+     "teal"
+    ],
+    [
+     "*qancha* masofa?",
+     84,
+     "copper"
+    ]
+   ]
+  },
+  {
+   "type": "stages",
+   "steps": [
+    {
+     "img": "both",
+     "dur": 4.4,
+     "badge": [
+      "IKKI NUQTA",
+      "teal"
+     ],
+     "lines": [
+      [
+       "*Shahar* va *karyer*",
+       76,
+       "teal"
+      ]
+     ],
+     "zoom": [
+      1.0,
+      1.1
+     ],
+     "view": [
+      1.0,
+      "center"
+     ],
+     "fx": [
+      {
+       "kind": "arrow",
+       "from": "city",
+       "at": "pit",
+       "color": "coral",
+       "delay": 1.0
+      }
+     ]
+    },
+    {
+     "img": "both",
+     "dur": 4.2,
+     "badge": [
+      "MASOFA",
+      "copper"
+     ],
+     "lines": [
+      [
+       "To'g'ri chiziqda",
+       72,
+       "teal"
+      ],
+      [
+       "*~7 km*",
+       96,
+       "copper"
+      ]
+     ],
+     "zoom": [
+      1.1,
+      1.15
+     ],
+     "view": [
+      1.0,
+      "center"
+     ]
+    },
+    {
+     "img": "kar",
+     "dur": 4.4,
+     "badge": [
+      "JUDA YAQIN",
+      "amber"
+     ],
+     "lines": [
+      [
+       "Ruda shahar *yonida*",
+       72,
+       "amber"
+      ],
+      [
+       "qazib olinadi",
+       66,
+       "teal"
+      ]
+     ],
+     "zoom": [
+      1.0,
+      1.1
+     ],
+     "view": [
+      1.0,
+      "center"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "dur": 4.6,
+   "img": "both",
+   "zoom": [
+    1.1,
+    1.2
+   ],
+   "lines": [
+    [
+     "Siz karyerdan",
+     70,
+     "teal"
+    ],
+    [
+     "*qancha* uzoqdasiz?",
+     80,
+     "copper"
+    ]
+   ]
+  }
+ ],
+ "instagram": "Olmaliq shahridan Qalmoqqir karyerigacha qancha masofa? 📏\n\nSun'iy yo'ldosh xaritasida o'lchasak, shahar markazidan karyergacha to'g'ri chiziqda taxminan 7 km. Ruda deyarli shahar yonida qazib olinadi.\n\n💬 Uyingizdan karyergacha qancha masofa?\n📍 Olmaliq\n\nManba: Relyef: Copernicus DEM GLO-30 (loyiha hisob-kitobi), surat: Copernicus Sentinel-2 (2025)\n\n#olmaliq #almalyk #toshkentviloyati #olmaliqliklar #uzbekistan #3d #ai_olmaliq",
+ "num": 17
+}

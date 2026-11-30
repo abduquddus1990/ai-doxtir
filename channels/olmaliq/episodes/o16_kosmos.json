@@ -1,0 +1,197 @@
+{
+ "id": "o16_kosmos",
+ "series": "Olmaliq sirlari",
+ "title": "Olmaliq kosmosdan qanday ko'rinadi",
+ "tags": [
+  "olmaliq",
+  "texnologiya"
+ ],
+ "assets": {
+  "fly": {
+   "build": "geo",
+   "params": {
+    "target": "olmaliq",
+    "dist": 30,
+    "tilt": 55,
+    "heading": 180,
+    "size": [
+     1080,
+     1920
+    ],
+    "fly": {
+     "frames": 5,
+     "dist_to": 12,
+     "heading_to": 180,
+     "tilt_to": 70
+    },
+    "pins": [
+     {
+      "at": "olmaliq",
+      "name": "city",
+      "marker": true
+     }
+    ]
+   },
+   "samples": 14
+  },
+  "top": {
+   "build": "geo",
+   "params": {
+    "target": "olmaliq",
+    "dist": 6,
+    "tilt": 80,
+    "heading": 180,
+    "size": [
+     1080,
+     1920
+    ]
+   },
+   "samples": 14
+  },
+  "low": {
+   "build": "geo",
+   "params": {
+    "target": "olmaliq",
+    "dist": 4,
+    "tilt": 35,
+    "heading": 220,
+    "size": [
+     1080,
+     1920
+    ]
+   },
+   "samples": 14
+  }
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "dur": 3.6,
+   "img": "fly",
+   "lines": [
+    [
+     "Olmaliq *kosmosdan*",
+     84,
+     "teal"
+    ],
+    [
+     "qanday ko'rinadi?",
+     72,
+     "teal"
+    ]
+   ]
+  },
+  {
+   "type": "stages",
+   "steps": [
+    {
+     "img": "top",
+     "dur": 4.2,
+     "badge": [
+      "SENTINEL-2",
+      "teal"
+     ],
+     "lines": [
+      [
+       "Yevropaning *Sentinel-2*",
+       66,
+       "teal"
+      ],
+      [
+       "sun'iy yo'ldoshi",
+       66,
+       "teal"
+      ]
+     ],
+     "zoom": [
+      1.0,
+      1.1
+     ],
+     "view": [
+      1.0,
+      "center"
+     ]
+    },
+    {
+     "img": "top",
+     "dur": 4.2,
+     "badge": [
+      "ANIQLIK",
+      "copper"
+     ],
+     "lines": [
+      [
+       "Bir piksel —",
+       72,
+       "teal"
+      ],
+      [
+       "*10 × 10 metr*",
+       86,
+       "copper"
+      ]
+     ],
+     "zoom": [
+      1.15,
+      1.3
+     ],
+     "view": [
+      1.0,
+      "center"
+     ]
+    },
+    {
+     "img": "low",
+     "dur": 4.4,
+     "badge": [
+      "HAR 5 KUNDA",
+      "amber"
+     ],
+     "lines": [
+      [
+       "Ikki sun'iy yo'ldosh",
+       66,
+       "teal"
+      ],
+      [
+       "har *~5 kunda* suratga oladi",
+       62,
+       "amber"
+      ]
+     ],
+     "zoom": [
+      1.0,
+      1.1
+     ],
+     "view": [
+      1.0,
+      "center"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "dur": 4.6,
+   "img": "top",
+   "zoom": [
+    1.1,
+    1.2
+   ],
+   "lines": [
+    [
+     "Uyingizni *topa*",
+     76,
+     "teal"
+    ],
+    [
+     "olasizmi?",
+     72,
+     "teal"
+    ]
+   ]
+  }
+ ],
+ "instagram": "Olmaliq kosmosdan qanday ko'rinadi? 🛰\n\nBu videodagi surat — Yevropaning Sentinel-2 sun'iy yo'ldoshlaridan (2025-yil avgust). Har bir piksel yerda 10×10 metrni qamraydi. Ikki sun'iy yo'ldosh birgalikda Yer yuzini taxminan har 5 kunda qayta suratga oladi.\n\n💬 Videoda uyingizni topa oldingizmi?\n📍 Olmaliq\n\nManba: Copernicus Sentinel-2 (ESA), Copernicus DEM\n\n#olmaliq #almalyk #toshkentviloyati #olmaliqliklar #uzbekistan #3d #ai_olmaliq #kosmos",
+ "num": 16
+}

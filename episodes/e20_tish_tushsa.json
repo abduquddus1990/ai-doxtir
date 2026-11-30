@@ -1,0 +1,206 @@
+{
+ "id": "e20_tish_tushsa",
+ "series": "Tish sirlari",
+ "title": "Tish tushib ketsa nima qilish kerak",
+ "tags": [
+  "stomatologiya",
+  "birinchi_yordam"
+ ],
+ "assets": {
+  "m0": {
+   "build": "molar",
+   "params": {}
+  },
+  "e0": {
+   "build": "section",
+   "params": {
+    "no_tooth": true
+   }
+  },
+  "s0": {
+   "build": "section",
+   "params": {}
+  }
+ },
+ "scenes": [
+  {
+   "type": "hook",
+   "dur": 3.4,
+   "img": "m0",
+   "pos": [
+    540,
+    1170
+   ],
+   "zoom": [
+    1.05,
+    1.2
+   ],
+   "center": "crown",
+   "lines": [
+    [
+     "Zarbadan tish",
+     76,
+     "teal"
+    ],
+    [
+     "*tushib ketdi*!",
+     88,
+     "coral"
+    ],
+    [
+     "Nima qilasiz?",
+     70,
+     "teal"
+    ]
+   ]
+  },
+  {
+   "type": "stages",
+   "steps": [
+    {
+     "img": "m0",
+     "dur": 4.2,
+     "view": [
+      1.0,
+      "crown"
+     ],
+     "badge": [
+      "1 · USHLANG",
+      "amber"
+     ],
+     "lines": [
+      [
+       "*Tojidan* ushlang,",
+       76,
+       "amber"
+      ],
+      [
+       "ildizga tegmang",
+       66,
+       "teal"
+      ]
+     ],
+     "fx": [
+      {
+       "kind": "ring",
+       "at": "top",
+       "color": "amber",
+       "delay": 0.7
+      }
+     ]
+    },
+    {
+     "img": "m0",
+     "dur": 4.2,
+     "view": [
+      1.0,
+      "crown"
+     ],
+     "badge": [
+      "2 · SAQLANG",
+      "blue"
+     ],
+     "lines": [
+      [
+       "Ishqalamang, *sutga*",
+       72,
+       "blue"
+      ],
+      [
+       "solib qo'ying",
+       66,
+       "teal"
+      ]
+     ]
+    },
+    {
+     "img": "e0",
+     "dur": 4.4,
+     "view": [
+      1.3,
+      "crown"
+     ],
+     "badge": [
+      "3 · TEZDA",
+      "coral"
+     ],
+     "lines": [
+      [
+       "*1 soat* ichida",
+       84,
+       "coral"
+      ],
+      [
+       "stomatologga!",
+       72,
+       "teal"
+      ]
+     ],
+     "fx": [
+      {
+       "kind": "ring",
+       "at": "gum",
+       "color": "coral",
+       "delay": 0.8
+      }
+     ]
+    },
+    {
+     "img": "s0",
+     "dur": 4.2,
+     "view": [
+      1.2,
+      "crown"
+     ],
+     "badge": [
+      "IMKONIYAT",
+      "teal"
+     ],
+     "lines": [
+      [
+       "Tez kelsangiz, tishni",
+       66,
+       "teal"
+      ],
+      [
+       "*qaytarish* mumkin",
+       76,
+       "teal"
+      ]
+     ],
+     "fx": [
+      {
+       "kind": "sparkle",
+       "at": "crown"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "dur": 4.6,
+   "img": "s0",
+   "pos": [
+    540,
+    980
+   ],
+   "scale": 1.0,
+   "center": "crown",
+   "lines": [
+    [
+     "Saqlab qo'ying —",
+     72,
+     "teal"
+    ],
+    [
+     "*kerak bo'lib qoladi*",
+     74,
+     "teal"
+    ]
+   ]
+  }
+ ],
+ "instagram": "Zarbadan doimiy tish tushib ketsa nima qilish kerak? 🚑\n\n1) Tishni tojidan ushlang, ildizga tegmang. 2) Iflos bo'lsa, sut bilan qisqa chayqang, ishqalamang. 3) Tishni sutga solib qo'ying (yoki shifokor ko'rsatmasiga ko'ra joyiga qo'ying). 4) Imkon qadar tezroq — ideal holda 1 soat ichida stomatologga boring. Sut tishini joyiga qo'yish tavsiya etilmaydi.\n\n💬 Bu videoni saqlab qo'ying va yaqinlaringizga ulashing\n📍 Olmaliq\n\n⚠️ Ma'lumot uchun. Tashxis va davolashni shifokor belgilaydi.\n\n#olmaliq #almalyk #toshkentviloyati #stomatologiya #tishlar #sogliq #3d #ai_doxtir #birinchiyordam",
+ "num": 20
+}
