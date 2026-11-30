@@ -9,7 +9,8 @@
   "o07_konchi",
   "o08_1951_bugun",
   "o09_dunyo",
-  "o10_2028"
+  "o10_2028",
+  "o11_balandlik"
  ],
  "log": {
   "2026-11-24_manual": [
@@ -39,6 +40,9 @@
   ],
   "2026-11-29_am": [
    "o10_2028"
+  ],
+  "2026-11-30_manual": [
+   "o11_balandlik"
   ]
  },
  "sponsor_counts": {},
