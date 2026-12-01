@@ -11,7 +11,8 @@
   "e09_tish_yuvish",
   "e10_gazli_ichimlik",
   "e11_tish_ipi",
-  "e12_ogiz_hidi"
+  "e12_ogiz_hidi",
+  "e13_sezuvchanlik"
  ],
  "log": {
   "2026-11-24": [
@@ -49,6 +50,9 @@
   ],
   "2026-11-30_pm": [
    "e12_ogiz_hidi"
+  ],
+  "2026-12-01_am": [
+   "e13_sezuvchanlik"
   ]
  },
  "sponsor_counts": {},

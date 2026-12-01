@@ -11,7 +11,8 @@
   "o09_dunyo",
   "o10_2028",
   "o11_balandlik",
-  "o12_chuqurlik"
+  "o12_chuqurlik",
+  "o13_vodiy"
  ],
  "log": {
   "2026-11-24_manual": [
@@ -47,6 +48,9 @@
   ],
   "2026-11-30_pm": [
    "o12_chuqurlik"
+  ],
+  "2026-12-01_am": [
+   "o13_vodiy"
   ]
  },
  "sponsor_counts": {},
