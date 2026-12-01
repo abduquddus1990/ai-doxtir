@@ -12,7 +12,8 @@
   "e10_gazli_ichimlik",
   "e11_tish_ipi",
   "e12_ogiz_hidi",
-  "e13_sezuvchanlik"
+  "e13_sezuvchanlik",
+  "e14_bola_korigi"
  ],
  "log": {
   "2026-11-24": [
@@ -53,6 +54,9 @@
   ],
   "2026-12-01_am": [
    "e13_sezuvchanlik"
+  ],
+  "2026-12-01_pm": [
+   "e14_bola_korigi"
   ]
  },
  "sponsor_counts": {},

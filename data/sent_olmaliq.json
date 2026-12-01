@@ -12,7 +12,8 @@
   "o10_2028",
   "o11_balandlik",
   "o12_chuqurlik",
-  "o13_vodiy"
+  "o13_vodiy",
+  "o14_qurama"
  ],
  "log": {
   "2026-11-24_manual": [
@@ -51,6 +52,9 @@
   ],
   "2026-12-01_am": [
    "o13_vodiy"
+  ],
+  "2026-12-01_pm": [
+   "o14_qurama"
   ]
  },
  "sponsor_counts": {},
