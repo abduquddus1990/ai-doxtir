@@ -17,7 +17,8 @@
   "o15_dumba",
   "o16_kosmos",
   "o17_masofa",
-  "o18_kasblar"
+  "o18_kasblar",
+  "o19_oqish"
  ],
  "log": {
   "2026-11-24_manual": [
@@ -71,6 +72,9 @@
   ],
   "2026-12-04_am": [
    "o18_kasblar"
+  ],
+  "2026-12-05_am": [
+   "o19_oqish"
   ]
  },
  "sponsor_counts": {},
