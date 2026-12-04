@@ -16,7 +16,8 @@
   "o14_qurama",
   "o15_dumba",
   "o16_kosmos",
-  "o17_masofa"
+  "o17_masofa",
+  "o18_kasblar"
  ],
  "log": {
   "2026-11-24_manual": [
@@ -67,6 +68,9 @@
   ],
   "2026-12-03_pm": [
    "o17_masofa"
+  ],
+  "2026-12-04_am": [
+   "o18_kasblar"
   ]
  },
  "sponsor_counts": {},

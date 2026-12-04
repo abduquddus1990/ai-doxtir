@@ -16,7 +16,8 @@
   "e14_bola_korigi",
   "e15_gijirlatish",
   "e16_homiladorlik",
-  "e17_sigaret"
+  "e17_sigaret",
+  "e18_chotka"
  ],
  "log": {
   "2026-11-24": [
@@ -69,6 +70,9 @@
   ],
   "2026-12-03_pm": [
    "e17_sigaret"
+  ],
+  "2026-12-04_am": [
+   "e18_chotka"
   ]
  },
  "sponsor_counts": {},
