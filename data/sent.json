@@ -18,7 +18,8 @@
   "e16_homiladorlik",
   "e17_sigaret",
   "e18_chotka",
-  "e19_ftor"
+  "e19_ftor",
+  "e20_tish_tushsa"
  ],
  "log": {
   "2026-11-24": [
@@ -77,6 +78,9 @@
   ],
   "2026-12-05_am": [
    "e19_ftor"
+  ],
+  "2026-12-05_pm": [
+   "e20_tish_tushsa"
   ]
  },
  "sponsor_counts": {},

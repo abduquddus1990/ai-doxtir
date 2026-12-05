@@ -18,7 +18,8 @@
   "o16_kosmos",
   "o17_masofa",
   "o18_kasblar",
-  "o19_oqish"
+  "o19_oqish",
+  "o20_3d_xarita"
  ],
  "log": {
   "2026-11-24_manual": [
@@ -75,6 +76,9 @@
   ],
   "2026-12-05_am": [
    "o19_oqish"
+  ],
+  "2026-12-05_pm": [
+   "o20_3d_xarita"
   ]
  },
  "sponsor_counts": {},
